@@ -1,5 +1,74 @@
 [
   {
+    "added" : "2026-11-28",
+    "date" : "2026-11-27 11:02",
+    "image" : "ticket-083.webp",
+    "message" : "What a lovely idea! :)",
+    "name" : "pnppl",
+    "number" : 83
+  },
+  {
+    "added" : "2026-11-28",
+    "date" : "2026-11-26 07:50",
+    "image" : "ticket-082.webp",
+    "message" : "I bought a thermal receipt printer two years ago with the idea of a 'web-based tiny fax' I _love_ your implementation, and am now subscribed to your RSS. Keep up the cool work!",
+    "name" : "Matthijs",
+    "number" : 82
+  },
+  {
+    "added" : "2026-11-28",
+    "date" : "2026-11-25 17:08",
+    "image" : "ticket-081.webp",
+    "message" : "What a lovely little thing you've done here. Just reading about it made me happy.\n\nLong live quickly litlle tech projects like this.",
+    "name" : "Adam",
+    "number" : 81,
+    "url" : "https://adders.blog",
+    "url_box" : {
+      "height" : 7,
+      "left" : 6,
+      "top" : 32,
+      "width" : 81
+    }
+  },
+  {
+    "added" : "2026-11-28",
+    "date" : "2026-11-25 15:50",
+    "image" : "ticket-080.webp",
+    "message" : "This is a most excellent guest receipt book.\n\nStay cool, Colin",
+    "name" : "Colin Devroe",
+    "number" : 80,
+    "url" : "https://cdevroe.com",
+    "url_box" : {
+      "height" : 7,
+      "left" : 6,
+      "top" : 37,
+      "width" : 58
+    }
+  },
+  {
+    "added" : "2026-11-28",
+    "date" : "2026-11-25 04:04",
+    "image" : "ticket-079.webp",
+    "message" : "Just read your blog post about the printer and it's really great! I had a bunch of these bought around the same time as you but I was too afraid to connect them to the Internet and accept submissions from people. I used them for other things, but none were so cool and I kinda regret not doing this now. Cheers!",
+    "name" : "Tony",
+    "number" : 79
+  },
+  {
+    "added" : "2026-11-28",
+    "date" : "2026-11-25 03:38",
+    "image" : "ticket-078.webp",
+    "message" : "What an absolutely charming way to celebrate the Internet!",
+    "name" : "Zinzy",
+    "number" : 78,
+    "url" : "https://zinzy.website/",
+    "url_box" : {
+      "height" : 8,
+      "left" : 6,
+      "top" : 39,
+      "width" : 89
+    }
+  },
+  {
     "added" : "2026-11-23",
     "date" : "2026-11-23 07:17",
     "image" : "ticket-076.webp",
