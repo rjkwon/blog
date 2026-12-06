@@ -6,7 +6,7 @@
       👈 <a href="/">Home</a>
     </p>
     <p>
-      Ever notice how cute craft beer cans are these days? Me too. When I see an especially cute one, I snap a photo and add it here. Welcome to my OnlyCans. 
+      Ever notice how cute craft beer cans are these days? Me too. When I see an especially cute one, I snap a photo and add it here. (Welcome to my OnlyCans.)
     </p>
     <p>
       Photo stream concept and design inspired by:
@@ -18,40 +18,38 @@
       Some other streams I've since found, post hoc: <a href="https://nice.rocks/">nice.rocks</a>
     </p>
 
-    
-{{ $cans := .Site.Data.cans }}
-{{ if gt (len $cans) 0 }}
-  {{ $last := index $cans (sub (len $cans) 1) }}
+{{- $cans := .Site.Data.cans }}
+{{- if gt (len $cans) 0 }}
+  {{- $last := index $cans (sub (len $cans) 1) }}
   <p>
     <small>
       Last updated:
-      {{ $last.takenAt | time.AsTime | time.Format "02 Jan 2006" }}
+      {{- $last.takenAt | time.AsTime | time.Format "02 Jan 2006" }}
     </small>
   </p>
-{{ end }}
-    
+{{- end }}    
 
   </div>
 
-  {{ $page := . }}
-  {{ $sortedAsc := sort .Site.Data.cans "takenAt" "asc" }}
-  {{ $sorted := sort .Site.Data.cans "takenAt" "desc" }}
+  {{- $page := . }}
+  {{- $sortedAsc := sort .Site.Data.cans "takenAt" "asc" }}
+  {{- $sorted := sort .Site.Data.cans "takenAt" "desc" }}
 
-  {{ range $photo := $sorted }}
-    {{ $index := 0 }}
-    {{ range $i, $x := $sortedAsc }}
-      {{ if eq $x.filename $photo.filename }}{{ $index = $i }}{{ end }}
-    {{ end }}
-    {{ $num := printf "%03d" (add $index 1) }}
+  {{- range $photo := $sorted }}
+    {{- $index := 0 }}
+    {{- range $i, $x := $sortedAsc }}
+      {{- if eq $x.filename $photo.filename }}{{ $index = $i }}{{ end }}
+    {{- end }}
+    {{- $num := printf "%03d" (add $index 1) }}
 
     <div class="can-item">
-      {{ with $page.Resources.GetMatch $photo.filename }}
-        {{ $thumb := .Filter (slice images.AutoOrient (images.Process "fit 640x853 webp q75")) }}
+      {{- with $page.Resources.GetMatch $photo.filename }}
+        {{- $thumb := .Filter (slice images.AutoOrient (images.Process "fit 640x853 webp q75")) }}
         <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ $photo.alt }}" title="{{ $photo.takenAt }}" loading="lazy">
-      {{ end }}
-      <span>{{ $num }} | {{ $photo.location }} | {{ $photo.caption }}</span>
+      {{- end }}
+      <span>{{ $num }}</span>
     </div>
-  {{ end }}
+  {{- end }}
 
 </div>
 {{ end }}
